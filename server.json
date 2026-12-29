@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.co.partfab/laser-cutting",
+  "description": "Quote UK laser-cut parts from DXF, DWG, SVG or dimensions and review delivery and Stripe checkout.",
+  "version": "1.0.0",
+  "websiteUrl": "https://partfab.co.uk/ai",
+  "remotes": [{"type":"streamable-http","url":"https://partfab.co.uk/mcp"}]
+}
